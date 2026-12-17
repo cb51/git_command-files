@@ -1,0 +1,6 @@
+ssh-keygen -t <dsa/rsa>
+
+# Then, run ssh-agent and store the identity in the agent.
+
+ssh-agent bash
+ssh-add
